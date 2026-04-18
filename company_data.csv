@@ -1,0 +1,11 @@
+funding_million,revenue_growth,employee_count,hiring_trend,industry,profit_status,market_condition,layoff_risk
+50,30,500,Hiring,Tech,Profit,Bull,Low
+10,-10,120,Freeze,Retail,Loss,Bear,High
+200,40,1500,Hiring,Tech,Profit,Bull,Low
+5,-20,80,Firing,Startup,Loss,Bear,High
+120,25,900,Hiring,Finance,Profit,Stable,Low
+30,5,300,Freeze,Tech,Loss,Stable,Medium
+8,-15,100,Firing,Startup,Loss,Bear,High
+300,35,2000,Hiring,Finance,Profit,Bull,Low
+15,-5,150,Freeze,Retail,Loss,Stable,Medium
+60,10,400,Freeze,Tech,Profit,Stable,Medium
